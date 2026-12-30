@@ -1,0 +1,4 @@
+comment = 'Oracle-like recycle bin for PostgreSQL 17 tables'
+default_version = '1.0'
+module_pathname = '$libdir/pg_recyclebin'
+relocatable = false
